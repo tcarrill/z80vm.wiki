@@ -15,3 +15,4 @@ typedef struct VM {
 	unsigned char memory[MEM_SIZE];
 } VM; 
 ```
+The Z80 has 8 8-bit general purpose registers represented by the `unsigned char array r[8]`.  The special purpose registers `ix`, `iy`, `sp`, and `pc` deal with memory addresses and are typed as `unsigned short` accordingly
