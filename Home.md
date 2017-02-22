@@ -1,6 +1,6 @@
 Welcome to the z80vm wiki!
 
-## Virtual Machine Structure
+## Basic Virtual Machine Structure
 The virtual machine is defined as a struct.  Its member variables represent the primitives of the machine (its registers) and its memory.  The memory is simply a char array of length 65,536, which is the max addressable by a 16-bit address bus.
 Below is the struct definition which can be found in the z80.h file.
 ```c
